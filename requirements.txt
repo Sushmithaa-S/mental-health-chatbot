@@ -1,0 +1,9 @@
+Flask
+Flask-CORS
+langchain
+chroma
+langchain-groq
+sentence-transformers
+pypdf
+langchain-community
+chromadb
